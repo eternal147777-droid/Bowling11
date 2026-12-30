@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Galaxy Bowling Assistant",
+  "version": "0.5.4",
+  "description": "Galaxy Bowling helper extension",
+  "content_scripts": [
+    {
+      "matches": ["https://galaxy.mobstudio.ru/web/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
